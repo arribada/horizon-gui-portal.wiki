@@ -1,0 +1,27 @@
+Working on the Pi using the keyboard and a monitor can be awkward to set up and time-consuming for minor changes. By enabling SSH, you can connect to the Pi over your network and configure it remotely.
+
+1. Attach the monitor, ethernet cable and keyboard into Pi **BEFORE** powering it on.
+
+2. Power on Pi.
+
+3. Enter default login information:
+
+   _Username_: pi
+
+   _Password_: raspberry
+
+4. Open the Raspberry Pi configuration menu:
+
+```
+sudo raspi-config
+```
+
+5. Select `Interfacing options`.
+
+6. Navigate to `SSH` and press Enter.
+
+7. Accept changes, finish and reboot the Pi:
+
+```
+sudo reboot
+```
