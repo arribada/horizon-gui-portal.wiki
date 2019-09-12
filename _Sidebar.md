@@ -13,3 +13,5 @@
 [Updating the backend tools](updating-the-backend-tools)
 
 [Updating the GUI](updating-the-gui)
+
+[Versioning](versioning)
