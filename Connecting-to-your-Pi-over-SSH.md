@@ -1,5 +1,7 @@
 Working on the Pi using the keyboard and a monitor can be awkward to set up and time-consuming for minor changes. By enabling SSH, you can connect to the Pi over your network and configure it remotely.
 
+If you use the image file provided, these steps have already been completed. This is only necessary if you wish to set up your Pi from a fresh Raspbian image.
+
 1. Attach the monitor, ethernet cable and keyboard into Pi **BEFORE** powering it on.
 
 2. Power on Pi.
