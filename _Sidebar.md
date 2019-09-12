@@ -1,15 +1,15 @@
 ## Table of contents
 
-* [Requirements](requirements)
+[Requirements](requirements)
 
-* [Flashing the Pi](flashing-the-pi)
+[Flashing the Pi](flashing-the-pi)
 
-* [Connecting to your Pi over SSH](connecting-to-your-pi-over-ssh)
+[Connecting to your Pi over SSH](connecting-to-your-pi-over-ssh)
 
-* [Temporarily regaining internet access](temporarily-regaining-internet-access)
+[Temporarily regaining internet access](temporarily-regaining-internet-access)
 
-* [Pushing files to the Pi](pushing-files-to-the-pi)
+[Pushing files to the Pi](pushing-files-to-the-pi)
 
-* [Updating the backend tools](updating-the-backend-tools)
+[Updating the backend tools](updating-the-backend-tools)
 
-* [Updating the GUI](updating-the-gui)
+[Updating the GUI](updating-the-gui)
