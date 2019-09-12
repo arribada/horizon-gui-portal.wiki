@@ -17,3 +17,10 @@ The following software and hardware are required to set up a Raspberry Pi with t
 * HDMI cable
 * Monitor with HDMI in
 * USB keyboard
+
+## Python tool/GUI requirements:
+These are installed already when using the provided image file.
+* `sudo apt-get install python-setuptools`
+* `sudo apt-get install build-essential`
+* `sudo apt-get install libgtk2.0-dev`
+* `pip install git+https://github.com/octophin/scute`
