@@ -18,7 +18,15 @@ The Balena Etcher is an application which can apply image files to drives (such 
 
 6. Insert flashed microSD into the Pi.
 
-7. Attach the monitor, ethernet cable and keyboard into Pi **BEFORE** powering it on.
+
+***
+### **NOTE:** The applied image has the SSH setup described [here](connecting-to-your-pi-over-ssh) already completed. This means that the Pi can either be communicated with directly using the keyboard and monitor, or remotely from another machine on your network.
+***
+
+
+### Direct connection:
+
+7. Attach the monitor and keyboard into Pi **BEFORE** powering it on.
 
 8. Power on the Pi.
 
@@ -29,3 +37,25 @@ The Balena Etcher is an application which can apply image files to drives (such 
    _Password_: raspberry
 
 10. Verify flash was a success by running command `ls`. Two folders should be present, `webserver` and `tools`. These are the GUI and the Python tools.
+
+### Remote connection over SSH:
+
+7. Attach ethernet cable to Pi.
+
+8. Power on the Pi.
+
+9. Open a command line/terminal window.
+
+10. Connect to the Pi over SSH:
+
+```
+ssh pi@raspberrypi
+```
+
+11. Enter default login information:
+
+    _Username_: pi
+
+    _Password_: raspberry
+
+12. Verify flash was a success by running command `ls`. Two folders should be present, `webserver` and `tools`. These are the GUI and the Python tools.
