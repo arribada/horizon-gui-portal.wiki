@@ -58,4 +58,9 @@ ssh pi@raspberrypi
 
     _Password_: raspberry
 
-12. Verify flash was a success by running command `ls`. Two folders should be present, `webserver` and `tools`. These are the GUI and the Python tools.
+12. Verify flash was a success by running command `ls`. Two folders should be present, `webserver` and `tools`. These are the GUI and the Python tools:
+
+```
+pi@raspberrypi:~ $ ls
+tools  webserver
+```
