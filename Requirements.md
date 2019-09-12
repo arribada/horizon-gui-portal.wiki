@@ -22,7 +22,11 @@ The following software and hardware are required to set up a Raspberry Pi with t
 
 ## Python tool/GUI requirements:
 These are installed already when using the provided image file.
-* `sudo apt-get install python-setuptools`
-* `sudo apt-get install build-essential`
-* `sudo apt-get install libgtk2.0-dev`
-* `pip install git+https://github.com/octophin/scute`
+* Python setup tools
+   * `sudo apt-get install python-setuptools`
+* Python build-essentials (Debian building tools)
+   * `sudo apt-get install build-essential`
+* libgtk
+   * `sudo apt-get install libgtk2.0-dev`
+* SCUTE
+   * `pip install git+https://github.com/octophin/scute`
