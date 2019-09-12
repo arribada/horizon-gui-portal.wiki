@@ -10,6 +10,8 @@ A **captive portal** is a WiFi access point which users can connect to. Once con
 
 **SCUTE** (Schema Compiled Utility Template Engine) is a Python library developed by Octophin. It creates GUI pages from JSON schema files. In this application the schema files are for the Horizon tag configuration files and SCUTE generates form pages for configuring tags. For more information on SCUTE, visit its [repository](https://github.com/Octophin/scute).
 
+**Image files** are files which can be applied to a drive to recreate the contents of previously ripped drive. FOr this application, a Raspberry Pi was set up with a functioning Horizon GUI and ripped to a .IMG which can turn microSD cards into exact duplicates of the functional setup.
+
 ## System overview:
 
 To run the Horizon GUI, you must host it on a Raspberry Pi as a Flask webserver. The GUI is written in Python and uses SCUTE to generate the forms which allow users to apply configurations to connected tags. 
