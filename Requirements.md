@@ -1,4 +1,4 @@
-The following software and hardware are required to set up a Raspberry Pi with the Horizon GUI.
+The following software and hardware are required to set up a Raspberry Pi with the Horizon GUI. Interacting with the Pi can be done directly with a USB keyboard, or remotely via SSH on another machine on the same network as the device.
 
 ## Software:
 * [Balena Etcher](https://www.balena.io/etcher/)
@@ -8,9 +8,9 @@ The following software and hardware are required to set up a Raspberry Pi with t
 * Raspberry Pi 3
 * A MicroSD card (and reader)
 * USB power cable
-* Ethernet cable
 
 ### Required for direct connection:
+* Ethernet cable
 * HDMI cable
 * Monitor with HDMI in
 * USB keyboard
