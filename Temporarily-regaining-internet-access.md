@@ -16,9 +16,11 @@ sudo nano /etc/dnsmasq.conf
 sudo reboot
 ```
 
-5. Perform all tasks requiring internet access.
+5. **Perform all tasks requiring internet access.**
 
 6. Reverse changes by accessing `dnsmasq.conf`, uncommenting `address=/#/192.168.220.1` and commenting out `#server=1.1.1.1`.
+
+7. Reboot the Pi.
 
 ***
 ### STANDARD DNSMASQ.CONF CONTENTS:
