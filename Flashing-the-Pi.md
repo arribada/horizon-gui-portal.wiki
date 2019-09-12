@@ -20,7 +20,7 @@ The Balena Etcher is an application which can apply image files to drives (such 
 
 
 ***
-### **NOTE:** The applied image has the SSH setup described [here](connecting-to-your-pi-over-ssh) already completed. This means that the Pi can either be communicated with directly using the keyboard and monitor, or remotely from another machine on your network.
+### The applied image has the SSH setup described [here](connecting-to-your-pi-over-ssh) already completed. This means that the Pi can either be communicated with directly using the keyboard and monitor, or remotely from another machine on your network.
 ***
 
 
