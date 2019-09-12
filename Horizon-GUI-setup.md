@@ -1,1 +1,0 @@
-This tool allows Arribada Horizon biologging tags to be configured, modified and, inspected. It is based around a captive portal which redirects all traffic to a custom Flask server.
