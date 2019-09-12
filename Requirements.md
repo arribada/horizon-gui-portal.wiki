@@ -18,6 +18,8 @@ The following software and hardware are required to set up a Raspberry Pi with t
 * Monitor with HDMI in
 * USB keyboard
 
+***
+
 ## Python tool/GUI requirements:
 These are installed already when using the provided image file.
 * `sudo apt-get install python-setuptools`
