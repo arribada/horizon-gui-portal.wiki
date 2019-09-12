@@ -19,3 +19,28 @@ sudo reboot
 5. Perform all tasks requiring internet access.
 
 6. Reverse changes by accessing `dnsmasq.conf`, uncommenting `address=/#/192.168.220.1` and commenting out `#server=1.1.1.1`.
+
+***
+### STANDARD DNSMASQ.CONF CONTENTS:
+
+```
+interface=wlan0       # Use interface wlan0
+
+server=1.1.1.1
+
+dhcp-range=192.168.220.50,192.168.220.150,12h # IP range and lease time
+
+#address=/#/192.168.220.1
+```
+
+### DNSMASQ.CONF CONTENTS WITH INTERNET ACCESS:
+
+```
+interface=wlan0       # Use interface wlan0
+
+#server=1.1.1.1
+
+dhcp-range=192.168.220.50,192.168.220.150,12h # IP range and lease time
+
+address=/#/192.168.220.1
+```
