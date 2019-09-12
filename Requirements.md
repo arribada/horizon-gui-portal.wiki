@@ -9,8 +9,11 @@ The following software and hardware are required to set up a Raspberry Pi with t
 * A MicroSD card (and reader)
 * USB power cable
 
-### Required for direct connection:
+### Required for remote connection and internet access:
+
 * Ethernet cable
+
+### Required for direct connection:
 * HDMI cable
 * Monitor with HDMI in
 * USB keyboard
