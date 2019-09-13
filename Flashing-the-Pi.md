@@ -66,3 +66,11 @@ ssh pi@raspberrypi
 pi@raspberrypi:~ $ ls
 tools  webserver
 ```
+
+13. Once flashed and running, your Pi will begin to broadcast as a wireless hotspot called `ArribadaHorizon`:
+
+![](https://raw.githubusercontent.com/arribada/horizon-gui-portal/master/wiki_images/04_wifi.png)
+
+14. Connect to this hotspot using the password `arribada` (you will lose internet access while connected to the hotspot).
+
+15. Once connected, access the GUI by attempting to access any website using your browser of choice.
