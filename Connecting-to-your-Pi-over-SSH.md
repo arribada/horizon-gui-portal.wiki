@@ -30,10 +30,12 @@ sudo raspi-config
 sudo reboot
 ```
 
-8. Now SSH is enabled, connect to the Pi by opening a terminal on a machine on the same network:
+8. Now SSH is enabled, connect to the Pi by opening a terminal or SSH client on a machine on the same network:
 
 ```
 ssh pi@raspberrypi
 ```
 
-9. Enter the password to complete the connection. By default it will be `raspberry`.
+9. Enter the password to complete the connection (by default it will be `raspberry`). For SSH clients you'll also need to use the username `pi`.
+
+![](https://raw.githubusercontent.com/arribada/horizon-gui-portal/master/wiki_images/03_login.png)
