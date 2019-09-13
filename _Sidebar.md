@@ -18,4 +18,6 @@
 
 [Updating SCUTE](updating-scute)
 
+[Creating a Raspberry Pi image](creating-a-raspberry-pi-image)
+
 [Versioning](versioning)
