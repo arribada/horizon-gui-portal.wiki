@@ -2,7 +2,7 @@ The following software and hardware are required to set up a Raspberry Pi with t
 
 ## Software:
 * [Balena Etcher](https://www.balena.io/etcher/)
-* Raspbian Lite custom image (downloadable from this repository)
+* Raspbian Lite custom image ([downloadable from this repository](https://github.com/arribada/horizon-gui-portal))
 
 ## Hardware:
 * Raspberry Pi 3
