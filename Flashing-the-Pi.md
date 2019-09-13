@@ -46,7 +46,7 @@ The Balena Etcher is an application which can apply image files to drives (such 
 
 9. Open a command line/terminal window.
 
-10. Connect to the Pi over SSH:
+10. Connect to the Pi over SSH with a SSH client such as PuTTY, or by using the command:
 
 ```
 ssh pi@raspberrypi
@@ -57,6 +57,8 @@ ssh pi@raspberrypi
     _Username_: pi
 
     _Password_: raspberry
+
+![](https://raw.githubusercontent.com/arribada/horizon-gui-portal/master/wiki_images/03_login.png)
 
 12. Verify flash was a success by running command `ls`. Two folders should be present, `webserver` and `tools`. These are the GUI and the Python tools:
 
