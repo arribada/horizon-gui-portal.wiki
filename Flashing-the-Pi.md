@@ -8,7 +8,7 @@ To save installing all requirements for the Horizon backend tools and the GUI we
 
 The Balena Etcher is an application which can apply image files to drives (such as the microSD card).
 
-3. Load the downloaded image file.
+3. Select the downloaded image file.
 
 4. Set the selected drive to the card (this should happen automatically). Use the drive size to work out if the correct drive has been inserted.
 
