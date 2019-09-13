@@ -19,3 +19,5 @@ chmod +x webserver/app.py
 ```
 
 5. Reboot Pi.
+
+6. If changes have been made to the underlying SCUTE library, make sure to [update that too](updating-scute).
