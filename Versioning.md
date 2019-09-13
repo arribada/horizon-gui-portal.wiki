@@ -1,4 +1,4 @@
-Versioning of Horizon tag hardware, firmware and supporting software is done as follows:
+Versioning of Horizon tag hardware, firmware and supporting software is done using a chain of semantic versions. These tell the user which version of hardware or software which it supports.
 
 ## Semantic versioning:
 
