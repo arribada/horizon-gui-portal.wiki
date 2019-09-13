@@ -16,4 +16,6 @@
 
 [Updating the GUI](updating-the-gui)
 
+[Updating the SCUTE](updating-the-scute)
+
 [Versioning](versioning)
