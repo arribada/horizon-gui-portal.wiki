@@ -9,6 +9,8 @@ The following software and hardware are required to set up a Raspberry Pi with t
 * A MicroSD card (and reader)
 * USB power cable
 
+![](https://raw.githubusercontent.com/arribada/horizon-gui-portal/master/wiki_images/05_hardware.jpg)
+
 ### Required for remote connection and internet access:
 
 * Ethernet cable
