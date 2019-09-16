@@ -21,7 +21,7 @@ The following software and hardware are required to set up a Raspberry Pi with t
 ***
 
 ## Python tool/GUI requirements:
-These are installed already when using the provided image file.
+These are installed already when using the provided image file and are only necessary when installing the Horizon GUI from scratch.
 * Python setup tools
    * `sudo apt-get install python-setuptools`
 * Python build-essentials (Debian building tools)
