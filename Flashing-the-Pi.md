@@ -1,5 +1,7 @@
 To save installing all requirements for the Horizon backend tools and the GUI webserver, an image file is provided in this repository which has all these installed and previous networking setup done.
 
+Once the image has been applied you will need to communicate with the Pi to verify it was successful. You can do this directly by attaching a monitor and a keyboard, or by establishing an SSH connection over the network. Use SSH if you don't possess a spare keyboard and HDMI monitor.
+
 1. Plug microSD card and reader into your machine.
 
 2. Open Balena Etcher
@@ -38,7 +40,7 @@ The Balena Etcher is an application which can apply image files to drives (such 
 
 10. Verify flash was a success by running command `ls`. Two folders should be present, `webserver` and `tools`. These are the GUI and the Python tools.
 
-### Remote connection over SSH:
+### SSH connection:
 
 7. Attach ethernet cable to Pi.
 
