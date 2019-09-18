@@ -68,7 +68,7 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-4.Set the service file's permissions:
+4. Set the service file's permissions:
 
 ```
 sudo chmod 644 horizongui.service
