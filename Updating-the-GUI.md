@@ -22,13 +22,6 @@ chmod +x webserver/app.py
 
 6. If changes have been made to the underlying SCUTE library, make sure to [update that too](updating-scute).
 
-7. Set app.py permissions to allow the Pi to run it on boot:
-
-```
-chown pi webserver/app.py
-chmod +x webserver/app.py
-```
-
 ## Setting GUI to run on boot
 
 If you're setting up the GUI for the first time on a fresh Pi (not using the provided image), you will have to also set up the system service which starts the Flask server on boot.
